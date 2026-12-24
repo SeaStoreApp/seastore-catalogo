@@ -1,4 +1,193 @@
 {
   "versionEsquema": 1,
-  "apps": []
+  "apps": [
+    {
+      "id": "calculadora-electrica",
+      "nombre": "Calculadora eléctrica",
+      "tipo": "store",
+      "estado": "publicada",
+      "categoria": "electricidad",
+      "resumen": "Calcula intensidades, consumo y coste, con la fórmula a la vista.",
+      "paraQuien": "Estudiantes de electricidad, instaladores y quien quiera saber cuánto gasta un aparato.",
+      "descripcion": "Escribes los datos, eliges las unidades y ves el resultado junto a la fórmula, ya con tus números puestos. Si un dato no puede ser, te avisa en vez de dar un resultado. Es una ayuda para hacer cálculos: no elige cables ni protecciones, y no sustituye a un profesional.",
+      "color": "#FACC15",
+      "icono": "apps/calculadora-electrica/icono.png",
+      "portada": "apps/calculadora-electrica/portada.png",
+      "capturas": [
+        "apps/calculadora-electrica/captura-1.png",
+        "apps/calculadora-electrica/captura-2.png",
+        "apps/calculadora-electrica/captura-3.png",
+        "apps/calculadora-electrica/captura-4.png"
+      ],
+      "funciones": [
+        {
+          "titulo": "Ley de Ohm",
+          "texto": "La intensidad, la tensión o la resistencia, a partir de las otras dos."
+        },
+        {
+          "titulo": "Monofásica y trifásica",
+          "texto": "La intensidad a partir de la potencia, la tensión y el cos φ."
+        },
+        {
+          "titulo": "Consumo y coste",
+          "texto": "Los kWh que gasta un aparato y lo que cuestan, con el precio que pongas tú."
+        },
+        {
+          "titulo": "Fórmula y pasos",
+          "texto": "La fórmula, la misma con tus números y cada paso hasta el resultado."
+        },
+        {
+          "titulo": "Ejemplos resueltos",
+          "texto": "Un caso de la vida diaria en cada cálculo, como un hervidor o un radiador."
+        },
+        {
+          "titulo": "Números sin dudas",
+          "texto": "Si uno se puede leer de dos formas, como 1.500, te pregunta cuál es."
+        }
+      ],
+      "novedades": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-24",
+          "texto": "Primera versión."
+        }
+      ],
+      "necesitaInternet": false,
+      "edadRecomendada": null,
+      "store": {
+        "idProducto": "9PMT6SQSNJX4",
+        "protocolo": "seastore-calculadora",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "id": "canalizaciones",
+      "nombre": "Canalizaciones",
+      "tipo": "web",
+      "estado": "proximamente",
+      "categoria": "electricidad",
+      "resumen": "Elige el tamaño de tubos, canales y bandejas para tus cables.",
+      "paraQuien": "Instaladores, técnicos y estudiantes que preparan una instalación.",
+      "descripcion": "Dices qué cables vas a pasar y por dónde, y te propone el tamaño mínimo. No calcula el calentamiento de los cables ni sustituye la revisión de un técnico.",
+      "color": "#4ADE80",
+      "icono": "apps/canalizaciones/icono.png",
+      "portada": "apps/canalizaciones/portada.png",
+      "capturas": [],
+      "funciones": [
+        {
+          "titulo": "Tubos, canales y bandejas",
+          "texto": "Cada uno con sus propias reglas."
+        },
+        {
+          "titulo": "Dibujo de la sección",
+          "texto": "Ves los cables dentro y cuánto sitio ocupan."
+        },
+        {
+          "titulo": "De dónde sale",
+          "texto": "Cada resultado dice qué tabla o fórmula se ha usado."
+        },
+        {
+          "titulo": "Informe en PDF",
+          "texto": "Para guardarlo o adjuntarlo a tu proyecto."
+        }
+      ],
+      "novedades": [],
+      "necesitaInternet": true,
+      "edadRecomendada": null
+    },
+    {
+      "id": "scratchy-sea",
+      "nombre": "Scratchy SEA",
+      "tipo": "store",
+      "estado": "proximamente",
+      "categoria": "juegos",
+      "resumen": "Rasca tarjetas, abre cofres y completa tu colección de cartas.",
+      "paraQuien": "Quien busque partidas cortas y disfrute coleccionando.",
+      "descripcion": "Un juego de rascar y descubrir. Las monedas son del juego: no se usa dinero real ni se ganan premios de verdad.",
+      "color": "#A78BFA",
+      "icono": "apps/scratchy-sea/icono.png",
+      "portada": "apps/scratchy-sea/portada.png",
+      "capturas": [],
+      "funciones": [
+        {
+          "titulo": "Rascas y cofres",
+          "texto": "Cada uno esconde monedas o cartas al azar."
+        },
+        {
+          "titulo": "Colección",
+          "texto": "Junta las cartas y mira cuáles te faltan."
+        }
+      ],
+      "novedades": [],
+      "necesitaInternet": false,
+      "edadRecomendada": null
+    },
+    {
+      "id": "asistente-sea",
+      "nombre": "Asistente SEA",
+      "tipo": "store",
+      "estado": "proximamente",
+      "categoria": "estudios",
+      "resumen": "Organiza apuntes, tareas y avisos. Para alumnos de SEA.",
+      "paraQuien": "Alumnos de SEA.",
+      "descripcion": "Los apuntes, las tareas y los avisos del curso, juntos en una sola ventana.",
+      "color": "#60A5FA",
+      "icono": "apps/asistente-sea/icono.png",
+      "portada": "apps/asistente-sea/portada.png",
+      "capturas": [],
+      "funciones": [
+        {
+          "titulo": "Apuntes",
+          "texto": "Escríbelos y encuéntralos cuando te hagan falta."
+        },
+        {
+          "titulo": "Tareas",
+          "texto": "Lo que tienes pendiente, a la vista."
+        },
+        {
+          "titulo": "Avisos",
+          "texto": "Te recuerda lo que has apuntado."
+        }
+      ],
+      "novedades": [],
+      "necesitaInternet": false,
+      "edadRecomendada": null
+    },
+    {
+      "id": "rebt-suite",
+      "nombre": "REBT Suite",
+      "tipo": "web",
+      "estado": "proximamente",
+      "categoria": "electricidad",
+      "resumen": "Prepara y guarda los cálculos de una instalación de baja tensión.",
+      "paraQuien": "Técnicos y estudiantes que trabajan con el reglamento de baja tensión (REBT).",
+      "descripcion": "Reúne en un mismo sitio los cálculos de una instalación, para prepararlos y volver a ellos más tarde. No sustituye la revisión de un técnico.",
+      "color": "#FB923C",
+      "icono": "apps/rebt-suite/icono.png",
+      "portada": "apps/rebt-suite/portada.png",
+      "capturas": [],
+      "funciones": [],
+      "novedades": [],
+      "necesitaInternet": true,
+      "edadRecomendada": null
+    },
+    {
+      "id": "planner-sea",
+      "nombre": "Planner SEA",
+      "tipo": "web",
+      "estado": "proximamente",
+      "categoria": "estudios",
+      "resumen": "Reparte las tareas de un trabajo en grupo en un tablero.",
+      "paraQuien": "Grupos que preparan un trabajo entre varios.",
+      "descripcion": "Un tablero con columnas para saber qué falta, quién lo hace y qué está terminado.",
+      "color": "#F472B6",
+      "icono": "apps/planner-sea/icono.png",
+      "portada": "apps/planner-sea/portada.png",
+      "capturas": [],
+      "funciones": [],
+      "novedades": [],
+      "necesitaInternet": true,
+      "edadRecomendada": null
+    }
+  ]
 }

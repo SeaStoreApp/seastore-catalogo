@@ -1,1 +1,18 @@
-{}
+{
+  "apps/asistente-sea/icono.png": "e29b1e890b701c118839a4a40b15b80ad76a1bcfa43ad10caa1a7e2e1d037f9d",
+  "apps/asistente-sea/portada.png": "9ba3819378dbf72c94d34e96f234b35fc1710794f49643799b2654c1eeec9730",
+  "apps/calculadora-electrica/captura-1.png": "389bc80d31ca68f797f5faf5fe8189cd94b24e7e95558ac316baa7cd4bacf70d",
+  "apps/calculadora-electrica/captura-2.png": "2b1da4bb3913c7f38c4bd746ab9e5a767611c9659978a533585d0d80ab2bdb9c",
+  "apps/calculadora-electrica/captura-3.png": "420bc1d8ff05e3ad11a4af93f01b64ea6009a67a4e6c124c5750e8384f727f70",
+  "apps/calculadora-electrica/captura-4.png": "b2afb6ab4f686f169efca7616dc99b7cf05ef38f532093fe42e7b485d9cf794c",
+  "apps/calculadora-electrica/icono.png": "adfe65549755ad183682fe27a40196bdaf139961e1f69636a57fca04b18a9504",
+  "apps/calculadora-electrica/portada.png": "5bc370ae0b4f89ab20334673dae5b985592db382d2282d3712a277601b3834c6",
+  "apps/canalizaciones/icono.png": "75888db3b67e70acad8bcae2158118b5761099195359854d0924409638ec0a6d",
+  "apps/canalizaciones/portada.png": "3ad23b4fba66d015abce61bf83f3eef05419cf50cd7f0455f220abe3575f957e",
+  "apps/planner-sea/icono.png": "1e72e665bbc481e5fbcc81149c579007cca86bdfa06925ad092bbafe6ea24819",
+  "apps/planner-sea/portada.png": "acdd25a4866111e101582604f5af6abb0bf107f9fcfa9ab04079b2137538278a",
+  "apps/rebt-suite/icono.png": "6e42a3a8bbe6d976dcf1341650d8686b46a837c8d46a62ed06a58715df4c7d18",
+  "apps/rebt-suite/portada.png": "570948b5125bc73805eb02d9769679f4fe98233bd8f099b255b22eabcf4d8e70",
+  "apps/scratchy-sea/icono.png": "82bc265d7bbd1c483fa8a3b47d7d109c8462489cd97f6c962d0b5ea96455477c",
+  "apps/scratchy-sea/portada.png": "a330e897fb88f145041a1431a42c70ce60f0a22136e3edda36962b6e381ab864"
+}
