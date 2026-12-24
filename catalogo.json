@@ -93,7 +93,8 @@
       ],
       "novedades": [],
       "necesitaInternet": true,
-      "edadRecomendada": null
+      "edadRecomendada": null,
+      "url": "https://ejemplo.test/enlace-falso"
     },
     {
       "id": "scratchy-sea",
