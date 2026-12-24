@@ -1,5 +1,5 @@
-# Revisa cada propuesta. `main` exige que «Comprobaciones» salga en verde: si se le cambia el nombre, hay que cambiarlo
-# también en sus reglas. Aquí no hay ninguna clave ni secreto, ni hace falta.
+# Revisa cada propuesta y publica en GitHub Pages lo que se une a `main`. `main` exige que «Comprobaciones» salga en
+# verde: si se le cambia el nombre, hay que cambiarlo también en sus reglas. Aquí no hay ninguna clave ni secreto.
 name: Catálogo
 
 on:
@@ -25,3 +25,31 @@ jobs:
           node-version: 24
       - name: Catálogo, imágenes y pruebas
         run: npm run comprobar
+      - name: Preparar lo que se publica
+        run: npm run construir
+      - name: Guardarlo para publicarlo
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: publicado
+
+  publicar:
+    name: Publicar
+    # Solo lo que ya está unido a `main` y ha pasado las comprobaciones. Nunca una propuesta.
+    needs: comprobar
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    # Una publicación detrás de otra, sin cortar la que esté en marcha.
+    concurrency:
+      group: publicar
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.publicacion.outputs.page_url }}
+    steps:
+      - id: publicacion
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
