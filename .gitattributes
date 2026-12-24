@@ -1,0 +1,3 @@
+# Los mismos bytes en Windows y en GitHub: las huellas y, más adelante, la firma dependen de ellos.
+* text=auto eol=lf
+*.png binary

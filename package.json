@@ -1,0 +1,15 @@
+{
+  "name": "seastore-catalogo",
+  "version": "1.0.0",
+  "description": "Catálogo de SeaStore: las apps, sus imágenes y su publicación",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "comprobar": "node herramientas/comprobar.mjs",
+    "imagenes": "node herramientas/imagenes.mjs",
+    "construir": "node herramientas/construir.mjs"
+  }
+}
